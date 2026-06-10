@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diabetes Prediction</title>
+</head>
+
+<body style="
+    margin:0;
+    padding:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+">
+
+    <div style="
+        background:white;
+        width:450px;
+        padding:30px;
+        border-radius:15px;
+        box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    ">
+
+        <h1 style="
+            text-align:center;
+            color:#333;
+            margin-bottom:25px;
+        ">
+            Diabetes Prediction
+        </h1>
+
+        <form  method="POST">
+
+            <label>Pregnancies</label><br>
+            <input type="number" name="pregnancies" required
+                style="width:100%; padding:10px; margin:8px 0 15px 0;"><br>
+
+            <label>Glucose Level</label><br>
+            <input type="number" name="glucose" required
+                style="width:100%; padding:10px; margin:8px 0 15px 0;"><br>
+
+            <label>Blood Pressure</label><br>
+            <input type="number" name="bloodpressure" required
+                style="width:100%; padding:10px; margin:8px 0 15px 0;"><br>
+
+            <label>Skin Thickness</label><br>
+            <input type="number" name="skinthickness" required
+                style="width:100%; padding:10px; margin:8px 0 15px 0;"><br>
+
+            <label>Insulin</label><br>
+            <input type="number" name="insulin" required
+                style="width:100%; padding:10px; margin:8px 0 15px 0;"><br>
+
+            <label>BMI</label><br>
+            <input type="number" step="0.1" name="bmi" required
+                style="width:100%; padding:10px; margin:8px 0 15px 0;"><br>
+
+            <label>Diabetes Pedigree Function</label><br>
+            <input type="number" step="0.001" name="dpf" required
+                style="width:100%; padding:10px; margin:8px 0 15px 0;"><br>
+
+            <label>Age</label><br>
+            <input type="number" name="age" required
+                style="width:100%; padding:10px; margin:8px 0 20px 0;"><br>
+
+            <button type="submit"
+                style="
+                width:100%;
+                padding:12px;
+                background:#4facfe;
+                color:white;
+                border:none;
+                border-radius:8px;
+                font-size:16px;
+                cursor:pointer;
+                ">
+                Predict
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
